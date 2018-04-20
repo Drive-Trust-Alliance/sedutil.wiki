@@ -1,1 +1,1 @@
-Copyright 2015-2017 Bright Plaza Inc
+Copyright 2015-2017 Bright Plaza Inc  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;                      Please support us on [Patreon](https://www.patreon.com/DriveTrust)
