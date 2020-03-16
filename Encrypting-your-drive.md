@@ -15,9 +15,9 @@ Download the rescue system for [BIOS](https://github.com/Drive-Trust-Alliance/ex
 
   Transfer the Rescue image to the USB stick.
 
-  Linux:  dd if=RESCUE32.img of=/dev/sd?     (/dev/sd? is the USB stick base device node, no number)  
+  Linux:  dd if=RESCUE32.img of=/dev/sd(x)     (/dev/sd(x) is the USB stick base device node, no number)  
                --or--  
-        dd if=RESCUE64.img of=/dev/sd?   
+        dd if=RESCUE64.img of=/dev/sd(x)   
   Windows:  use [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/) from sourceforge to write the image to the USB stick
   
 Boot the USB thumb drive with the rescue system on it.
