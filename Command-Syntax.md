@@ -36,4 +36,4 @@ enableLockingRange &lt;0-15&gt; &lt;password&gt; &lt;device&gt; | Activate a loc
 disableLockingRange &lt;0-15&gt; &lt;password&gt; &lt;device&gt; | Deactivate a locking range
 setupLockingRange &lt;0-15&gt; &lt;startLBA&gt; &lt;#LBA&gt; &lt;password&gt; &lt;device&gt; | Set/Change the LBAs controlled by a locking range. Changing the locking range that controls a LBA will ERASE ALL THE DATA on that locking range.
 readonlyLockingRange &lt;0-15&gt; &lt;password&gt; &lt;device&gt; | Enable a locking range with only write locking active.  Creates a read only area at power up.
-listLockingRanges &lt;password&gt; &lt;device&gt; | List the status and configutation of the locking ranges on a device.
+listLockingRanges &lt;password&gt; &lt;device&gt; | List the status and configuration of the locking ranges on a device.
