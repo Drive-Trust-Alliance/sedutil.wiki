@@ -2,7 +2,7 @@
 **Both the PBA and rescue systems use the us_english keyboard.  This can cause issues 
 when setting the password on your normal operating system if you use another 
 keyboard mapping.  To make sure the PBA recognizes your password you are encouraged
-to set up you drive from the rescue system as described on this page.**
+to set up your drive from the rescue system as described on this page.**
   
 ## Prepare a bootable rescue system
 Download the rescue system for [BIOS](https://github.com/Drive-Trust-Alliance/exec/blob/master/RESCUE32.img.gz?raw=true) or [64bit UEFI](https://github.com/Drive-Trust-Alliance/exec/blob/master/RESCUE64.img.gz?raw=true) machine  
