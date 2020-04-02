@@ -141,7 +141,7 @@ Expected Output:
 - 14:22:21.590 INFO: MBRDone set on 
 ```
   
-## Your drive in now using OPAL locking.    
+## Your drive is now using OPAL locking.    
 You now need to **COMPLETELY POWER DOWN YOUR SYSTEM**  
 This will lock the drive so that when you restart your system it will boot the PBA.  
 
