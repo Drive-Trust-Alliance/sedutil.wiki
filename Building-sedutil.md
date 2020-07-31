@@ -16,17 +16,20 @@ make CONF=”” build where conf is one of the NetBeans configurations.
 There is also an autotools based make system in the project root.  This is the standard ./configure, make, make install that is expected with autotools.
 
 To build the Syslinux based PBA:
+```
 cd /dir/containing/syslinux
 make clean
 make bios
-
+```
 When the PBA has compiled you can build the image using the shell script in sedutil/images
+```
 cd /dir/containing/sedutil-cli
 cd images
 sudo ./buildbiospba
-
+```
 To build the a Linux based PBA:
-
+```
 cd /dir/containing/sedutil-cli
 cd images
 sudo ./script-to-build-pba
+```
