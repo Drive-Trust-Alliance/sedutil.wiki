@@ -3,7 +3,7 @@
 
 The PSID revert function is useful if a third-party application or your OS has locked your drive and you are no longer able to access it because of some failure.  It allows you to regain the use of the drive but all of the data on the drive will be erased.  This should only be used if you have exhausted all other recovery methods.
 
-The PSID is a 32 character password that can be used to prove you have physical access to the drive.  It is printed on the drive label.  Here is a [picture](http://www.tweaktown.com/image.php?image=imagescdn.tweaktown.com/content/6/7/6714_10_samsung_850_pro_256gb_ssd_review_full.jpg) of the PSID printed on a Samsung 850 PRO.
+The PSID is a 32 character password that can be used to prove you have physical access to the drive.  It is printed on the drive label.  Here is a [picture](http://www.tweaktown.com/image.php?image=imagescdn.tweaktown.com/content/6/7/6714_10_samsung_850_pro_256gb_ssd_review_full.jpg) of the PSID printed on a Samsung 850 PRO. It must be entered in ALL CAPS without dashes.
 
  
 
