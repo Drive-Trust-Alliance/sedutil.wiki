@@ -38,7 +38,7 @@ No more disks present ending scan
 
 ```
 
-Verify that your drive has a 2 in the second column indicating OPAL 2 support.
+Verify that your drive has a 2 (or a 12) in the second column indicating OPAL 2 support.
 If it doesn't **do not proceed**, there is something that is preventing sedutil from
 supporting your drive.  If you continue you may **erase all of your data**
 
