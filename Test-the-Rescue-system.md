@@ -8,7 +8,7 @@ Download the [Rescue Image](https://github.com/Drive-Trust-Alliance/exec/blob/ma
 
 Transfer the Rescue image to the USB stick.
 
-Linux:  dd if=RESCUE32.img of=/dev/sd?     (/dev/sd? is the USB stick base device node, no number)  
+Linux:  `# dd if=RESCUE32.img of=/dev/sd?`     (`/dev/sd?` is the USB stick base device node, no number)  
 Windows:  use Win32DiskImager from sourceforge to write the image to the USB stick
 
  
