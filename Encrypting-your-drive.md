@@ -22,8 +22,10 @@ Download the rescue system for [BIOS](https://github.com/Drive-Trust-Alliance/ex
   
 Boot the USB thumb drive with the rescue system on it.
 You will see the Login prompt:
+
 `DriveTrust login: _`
-enter "root". There is no password so you will get a root shell prompt
+
+Enter "root". There is no password so you will get a root shell prompt
 # **ALL** steps below should be run on the **RESCUE SYSTEM**
 ## Test sedutil 
 enter the command `sedutil-cli --scan`  
